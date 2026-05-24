@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#003B36" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6EFFC5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#003B36" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lc1"><rect x="556" y="505" width="195" height="613"/></clipPath>
+    <clipPath id="lc2"><path d="M750.9 1117.3 L724.4 1102 L556.7 1005.2 L556.7 617.8 L724.4 521 L750.9 505.7 L750.9 628.1 L662.7 679 L662.7 944 L750.9 994.9 Z"/></clipPath>
+    <clipPath id="lc3"><rect x="750" y="383" width="196" height="612"/></clipPath>
+    <clipPath id="lc4"><path d="M750.9 994.9 L777.4 979.7 L945.1 882.8 L945.1 495.5 L777.4 398.6 L750.9 383.4 L750.9 505.7 L839.1 556.7 L839.1 821.6 L750.9 872.6 Z"/></clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Frame -->
+  <rect x="1" y="1" width="1198" height="628" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="300" height="3" fill="url(#accent-line)"/>
+
+  <!-- Logo mark — scaled and positioned left-center -->
+  <!-- Scale: 0.21, origin (515,370), target position x=72, y=130 -->
+  <g transform="translate(-36 46) scale(0.21)" opacity="0.95">
+    <!-- Left C shape -->
+    <g clip-path="url(#lc1)">
+      <path fill="#F5F5F3" d="M750.9 1117.3 L724.4 1102 L556.7 1005.2 L556.7 617.8 L724.4 521 L750.9 505.7 L750.9 628.1 L662.7 679 L662.7 944 L750.9 994.9 Z"/>
+    </g>
+    <!-- Left diagonal fill -->
+    <g clip-path="url(#lc2)">
+      <path fill="#F5F5F3" d="M358.8 1044.2 L579.8 442.5 L949 578.1 L728 1179.8 Z"/>
+    </g>
+    <!-- Right C shape -->
+    <g clip-path="url(#lc3)">
+      <path fill="#F5F5F3" d="M750.9 994.9 L777.4 979.7 L945.1 882.8 L945.1 495.5 L777.4 398.6 L750.9 383.4 L750.9 505.7 L839.1 556.7 L839.1 821.6 L750.9 872.6 Z"/>
+    </g>
+    <!-- Right diagonal fill -->
+    <g clip-path="url(#lc4)">
+      <path fill="#F5F5F3" d="M649.5 977.6 L756.4 351.1 L1046.6 400.7 L939.6 1027.2 Z"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="238" y="278"
+    font-family="Arial Black, Arial, Helvetica, sans-serif"
+    font-size="90" font-weight="900"
+    fill="#F5F5F3"
+    letter-spacing="-3">PuntoCero</text>
+
+  <!-- Accent rule -->
+  <rect x="238" y="308" width="56" height="2" fill="#6EFFC5" rx="1"/>
+
+  <!-- Category -->
+  <text x="238" y="364"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="19" font-weight="400"
+    fill="#6EFFC5"
+    letter-spacing="7">MARKETING DIGITAL</text>
+
+  <!-- Description -->
+  <text x="238" y="418"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="18"
+    fill="rgba(245,245,243,0.42)"
+    letter-spacing="0.3">Creamos y escalamos marcas digitales mediante</text>
+  <text x="238" y="444"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="18"
+    fill="rgba(245,245,243,0.42)"
+    letter-spacing="0.3">contenido, estrategia e inteligencia artificial.</text>
+
+  <!-- Bottom info -->
+  <text x="238" y="552"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="13"
+    fill="rgba(245,245,243,0.22)"
+    letter-spacing="3">MAR DEL PLATA · ARGENTINA</text>
+
+  <text x="238" y="575"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="13"
+    fill="rgba(110,255,197,0.35)"
+    letter-spacing="1">puntoceromdp@gmail.com</text>
+
+  <!-- Right side subtle grid lines -->
+  <line x1="900" y1="80" x2="900" y2="550" stroke="#1A1A1A" stroke-width="1"/>
+  <line x1="1050" y1="80" x2="1050" y2="550" stroke="#1A1A1A" stroke-width="1"/>
+  <line x1="900" y1="200" x2="1150" y2="200" stroke="#1A1A1A" stroke-width="1"/>
+  <line x1="900" y1="350" x2="1150" y2="350" stroke="#1A1A1A" stroke-width="1"/>
+  <line x1="900" y1="500" x2="1150" y2="500" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- Corner accent bottom-right -->
+  <rect x="900" y="627" width="300" height="3" fill="url(#accent-line)" transform="rotate(180 1050 628.5)"/>
+</svg>
